@@ -92,3 +92,4 @@ for i in range(total_frames):
     # Rodapé
     credit_text = "Space Apps 2025 (NEO) — sem endosso"
     cv2.putText(frame, credit_text, (50, altura - 30), cv2.FONT_
+
